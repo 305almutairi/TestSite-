@@ -5,7 +5,7 @@
 <title>تُكلا للمحاماة والاستشارات القانونية</title>
 <meta name="claude:search" content="موقع شركة تُكلا للمحاماة والاستشارات القانونية في جدة. صفحة واحدة متحركة بالأزرق الداكن والرمادي الفاتح، فيها ميزان يميل مع التمرير، وقائمة 26 خدمة قانونية، وشركاء النجاح، وبيانات التواصل.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300..700&display=swap" rel="stylesheet">
 <style>
 :root{--n:#232841;--n2:#191d33;--g:#e0e0df;--m:#8a8ea6;--l:rgba(224,224,223,.18);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -148,6 +148,32 @@ footer{background:var(--n2);padding:1.5rem;text-align:center;font-size:.85rem;co
 :focus-visible{outline:2px solid var(--g);outline-offset:3px}
 .fv #hero .lk path{animation:none;stroke-dashoffset:0;fill-opacity:1;stroke-opacity:0}
 .fv #hero .st i{animation:none;transform:none;opacity:1}
+
+/* section curves */
+.dv{position:absolute;top:-1px;left:0;width:100%;height:clamp(40px,7vw,90px);transform-origin:top;pointer-events:none;z-index:1}
+.dv path{fill:var(--dvc)}
+@supports(animation-timeline:view()){.dv{animation:dvg linear both;animation-timeline:view();animation-range:entry 0% cover 35%}}
+@keyframes dvg{from{transform:scaleY(0)}to{transform:none}}
+/* arabic type play */
+h2.ln .w>i{transition:transform .9s cubic-bezier(.2,.8,.2,1),font-weight .3s}
+/* scale */
+.bs{--t:12deg;position:relative;height:clamp(330px,60vw,400px);width:min(680px,100%);margin:3rem auto 0;color:var(--n)}
+.in .bs[data-s="0"]{--t:9deg}.in .bs[data-s="1"]{--t:0deg}.in .bs[data-s="2"]{--t:-9deg}
+.bp{position:absolute;left:50%;top:20px;bottom:40px;width:2px;background:currentColor;translate:-50% 0}
+.bb{position:absolute;top:20px;inset-inline:0;height:0;transform-origin:50% 0;transform:rotate(var(--t));transition:transform 1.2s cubic-bezier(.34,1.56,.64,1)}
+.bb:before{content:"";position:absolute;inset-inline:60px;top:-1px;height:2px;background:currentColor}
+.bb:after{content:"";position:absolute;left:50%;top:-7px;width:14px;height:14px;background:currentColor;rotate:45deg;translate:-50% 0}
+.pa{position:absolute;top:0;width:120px;display:grid;justify-items:center;transform-origin:50% 0;transform:rotate(calc(var(--t)*-1));transition:transform 1.2s cubic-bezier(.34,1.56,.64,1)}
+.pr{right:0}.pl{left:0}
+.pa svg{width:110px;height:74px;fill:none;stroke:currentColor;stroke-width:1.2}
+.bs button{font:700 1.15rem/1.5 "Readex Pro",sans-serif;color:inherit;background:none;border:1px solid;cursor:pointer;transition:background .4s,color .4s}
+.pa button{min-width:120px;border-top-width:2px;border-radius:0 0 60px 60px;padding:.5rem 1rem 1rem}
+.bk{position:absolute;bottom:0;left:50%;translate:-50% 0;padding:.4rem 1.6rem}
+.bs button.a{background:var(--n);color:var(--g)}
+.wd{max-width:640px;margin:2.5rem auto 0;text-align:center;min-height:9.5rem;transition:opacity .25s,transform .25s}
+.wd.sw{opacity:0;transform:translateY(8px)}
+.wd h4{font:700 2.2rem/1.3 "Readex Pro"}.wd p{margin-top:.5rem;font-size:1.02rem;line-height:1.9}
+@media(max-width:480px){.pa{width:104px}.pa svg{width:96px}.pa button{min-width:104px;font-size:1rem}.bb:before{inset-inline:52px}}
 </style>
 </head>
 <body>
@@ -190,7 +216,9 @@ footer{background:var(--n2);padding:1.5rem;text-align:center;font-size:.85rem;co
 <div class="sg"><div class="pn" id="pn"><span class="no" id="pno">01</span><h3 id="pt1"></h3><p id="pp"></p></div><ul class="sl" id="sl"></ul></div></section>
 
 <section class="sec lt rv" id="wy"><h2 class="sp ln">لمــاذا تُكــلا؟</h2>
-<div class="wy"><div><h4>الخبــرة</h4><p>فريق من المحامين والمستشارين تفوق خبراتهم 10 سنوات، ويحملون درجات عليا في القانون.</p></div><div><h4>الاحتــراف</h4><p>نجمع بين العمق الأكاديمي والفهم العملي لنقدم استشارات دقيقة، وحلولًا قانونية مصممة خصيصًا لتواكب تطلعات عملائنا.</p></div><div><h4>الابتــكار</h4><p>لا نقدم حلولًا فحسب، بل نبني شراكاتنا على الثقة والشفافية والجودة.</p></div></div>
+<p style="opacity:.7">اضغط على الكفّة أو مرّر عليها لترى كيف يتوازن الميزان.</p>
+<div class="bs" id="bs" data-s="1"><div class="bp"></div><div class="bb"><div class="pa pr"><svg viewBox="0 0 100 80"><path d="M50 0L4 80M50 0L96 80"/></svg><button data-i="0">الخبرة</button></div><div class="pa pl"><svg viewBox="0 0 100 80"><path d="M50 0L4 80M50 0L96 80"/></svg><button data-i="2">الابتكار</button></div></div><button class="bk" data-i="1">الاحتراف</button></div>
+<div class="wd"><h4 id="wh"></h4><p id="wp"></p></div>
 <div class="bd"><b>تميّز يُبنى على الخبرة، ويقوده النخبة</b>نؤمن أن القيمة الحقيقية لأي كيان قانوني تكمن في فريقه، ولهذا نفخر بأن يقود خدماتنا نخبة من الكفاءات القانونية والشرعية والإدارية، يجمعهم التأهيل الأكاديمي الرفيع، والخبرة العملية العميقة، والرؤية الاستراتيجية الواسعة.</div></section>
 
 <section class="sec lt rv" id="pt" style="padding-top:0"><h2 class="sp ln">شركــاء النجــاح</h2>
@@ -217,7 +245,8 @@ pick(0);
 const P=[];
 const mk=P.map(p=>'<span>'+p+'<i class="dm"></i></span>').join("");$("#mq").innerHTML=mk+mk;
 const L=`M21.88 125.92C17.96 125.59 8.28 123.51 7.01 122.74C6.41 122.37 6.21 121.77 6.27 120.49C6.36 118.60 6.62 118.43 9.75 118.31C17.84 117.99 25.71 116.10 32.92 112.74C42.97 108.06 47.56 102.66 48.50 94.40C49.01 89.88 49.04 78.26 48.56 71.12C48.19 65.65 48.12 64.53 47.94 61.31C47.18 48.13 47.42 37.38 48.54 35.13C48.89 34.43 49.36 34.06 49.80 34.17C50.50 34.35 50.67 35.03 50.87 38.50C51.00 40.56 51.26 43.45 51.62 46.62C51.69 47.21 51.83 48.59 51.94 49.69C52.04 50.79 52.16 51.83 52.19 52.00C52.22 52.17 52.39 53.77 52.56 55.56C52.74 57.35 53.04 60.36 53.25 62.25C53.45 64.14 53.67 66.42 53.75 67.31C53.82 68.21 54.05 70.03 54.26 71.38C54.46 72.72 54.66 74.04 54.69 74.31C55.11 77.53 56.85 86.85 57.51 89.35C59.14 95.56 62.34 98.90 68.00 100.33C71.11 101.11 78.76 100.70 84.62 99.43C87.28 98.85 87.81 98.71 89.56 98.12C95.31 96.17 97.93 93.54 96.70 90.94C96.00 89.44 94.58 87.83 89.13 82.31C81.36 74.46 78.27 70.97 76.21 67.72C72.71 62.21 72.39 51.16 75.58 46.01C77.02 43.70 77.44 43.40 85.69 38.72C87.75 37.56 89.94 36.31 90.56 35.95C91.18 35.58 92.45 34.88 93.38 34.38C94.30 33.87 95.93 32.97 97.00 32.37C100.34 30.49 106.78 26.95 114.12 22.96C115.33 22.30 117.04 21.36 117.94 20.87C119.86 19.80 122.57 18.33 125.25 16.88C126.32 16.31 127.67 15.57 128.25 15.24C129.08 14.78 135.74 11.19 137.38 10.32C140.84 8.48 141.40 8.34 141.86 9.21C142.10 9.68 142.05 17.79 141.80 18.32C141.48 19.00 141.47 19.00 134.31 22.84C133.35 23.36 131.86 24.16 131.00 24.63C130.14 25.09 128.20 26.13 126.69 26.94C125.17 27.75 123.18 28.81 122.25 29.31C121.32 29.81 119.04 31.02 117.19 32.00C115.33 32.98 112.38 34.54 110.62 35.47C102.71 39.66 102.70 39.66 91.88 45.25C80.85 50.94 78.05 53.07 78.62 55.33C79.32 58.19 93.00 73.26 101.08 80.08C101.64 80.55 103.08 81.78 104.27 82.82C119.39 95.93 129.14 100.75 140.56 100.75C142.69 100.75 143.53 100.70 149.00 100.24C156.85 99.58 161.35 97.70 163.83 94.05C164.56 92.97 164.56 92.97 164.56 91.95C164.56 90.92 164.56 90.92 163.17 88.06C161.53 84.69 161.44 84.37 161.54 82.32C161.67 80.04 162.65 73.32 162.95 72.67C163.33 71.88 164.19 71.82 164.91 72.54C165.76 73.39 169.05 80.19 169.62 82.28C171.50 89.14 170.68 97.70 167.55 103.88C163.51 111.84 158.13 114.14 142.12 114.76C138.75 114.89 138.12 114.89 136.62 114.70C124.71 113.25 113.45 106.48 105.34 95.91C104.67 95.04 104.44 94.88 103.89 94.88C103.21 94.88 103.01 95.23 102.69 96.95C101.83 101.65 99.02 106.24 95.17 109.22C92.53 111.27 87.23 113.44 83.49 114.00C82.57 114.14 81.30 114.33 80.68 114.43C76.81 115.04 68.39 114.95 65.19 114.26C58.68 112.88 55.27 109.14 53.69 101.68C53.09 98.81 52.35 98.48 51.76 100.81C50.22 106.83 47.28 112.29 42.79 117.51C38.47 122.52 34.41 124.94 29.00 125.75C28.06 125.89 22.93 126.02 21.88 125.92ZM33.29 104.75C32.55 104.31 31.77 102.60 31.50 100.83C31.29 99.51 30.35 95.77 29.70 93.73C28.61 90.28 27.08 87.61 22.52 81.16C19.51 76.91 13.93 70.74 8.98 66.16C6.02 63.43 6.31 64.56 6.31 55.94C6.31 48.27 6.33 48.08 6.95 47.92C7.59 47.76 7.91 48.13 15.49 57.67C24.89 69.51 30.53 78.81 32.98 86.52C33.69 88.73 34.23 91.83 34.70 96.19C34.86 97.77 35.08 99.79 35.19 100.69C35.51 103.55 35.40 104.41 34.64 104.80C34.14 105.06 33.77 105.05 33.29 104.75ZM132.44 79.84C130.40 79.00 129.33 78.22 126.14 75.26C124.52 73.76 124.18 73.22 124.38 72.47C124.61 71.63 126.88 68.71 130.66 64.35C132.37 62.39 132.40 62.40 136.72 65.52C140.28 68.08 142.04 69.22 142.57 69.32C143.45 69.49 143.37 69.56 147.53 64.78C149.43 62.60 149.62 62.60 152.81 64.69C153.84 65.36 155.17 66.21 155.76 66.57C156.97 67.33 158.90 68.95 159.27 69.54C159.83 70.43 159.47 71.15 156.61 74.92C152.71 80.07 152.28 80.45 150.81 80.13C149.00 79.72 145.03 76.95 143.14 74.77C141.73 73.16 140.92 73.18 139.60 74.86C138.34 76.47 135.64 79.45 135.13 79.81C134.35 80.35 133.67 80.36 132.44 79.84ZM131.28 54.61C130.48 54.31 131.51 53.57 142.35 46.67C143.20 46.13 144.73 45.14 145.75 44.47C146.78 43.80 148.13 42.94 148.76 42.55C150.62 41.40 150.67 40.85 149.07 39.46C146.59 37.29 146.17 36.60 146.29 34.81C146.54 30.84 150.86 26.90 153.49 28.24C155.17 29.10 155.60 30.56 155.11 33.81C154.75 36.27 154.84 36.77 155.94 38.29C156.51 39.09 156.67 39.73 156.57 40.81C156.40 42.70 155.94 43.01 154.21 42.40C152.34 41.74 152.05 41.84 150.26 43.76C146.00 48.32 139.80 52.19 133.50 54.22C132.06 54.68 131.65 54.76 131.28 54.61ZM152.38 35.00C152.88 34.49 152.62 33.21 151.89 32.59C150.63 31.54 148.54 32.69 149.50 33.91C150.31 34.94 151.85 35.52 152.38 35.00ZM7.06 24.89C6.42 24.61 6.16 23.81 6.32 22.57C6.50 21.12 6.79 20.93 12.06 18.91C13.51 18.36 18.91 16.25 20.69 15.54C21.44 15.24 23.38 14.48 25.00 13.86C26.62 13.24 28.56 12.49 29.31 12.19C30.07 11.90 31.70 11.27 32.94 10.81C34.17 10.34 36.54 9.44 38.19 8.81C43.21 6.88 42.33 7.06 46.81 7.06C48.94 7.06 50.84 7.11 51.03 7.16C51.73 7.35 51.34 7.95 50.19 8.43C49.41 8.76 44.52 10.65 42.31 11.48C41.21 11.89 39.33 12.62 38.12 13.10C36.92 13.58 35.80 14.01 35.62 14.06C35.45 14.11 33.68 14.80 31.69 15.58C27.47 17.24 25.94 17.84 22.19 19.31C20.68 19.90 18.76 20.66 17.94 20.99C17.11 21.33 15.85 21.83 15.12 22.11C12.81 22.98 9.71 24.22 9.00 24.55C8.22 24.91 7.43 25.05 7.06 24.89Z`;document.querySelectorAll("svg.lg").forEach(s=>s.innerHTML='<path pathLength="1" d="'+L+'"/>');
-document.querySelectorAll(".sp").forEach(h=>{h.innerHTML='<span class="tx">'+h.textContent.split(" ").map(w=>'<span class="w"><i>'+w+'</i></span>').join(" ")+'</span>'});
+const DU="بتثجحخسشصضطظعغفقكلمنهيئى",K=w=>{let k=w.indexOf("ـ");if(k>=0)return k;const j=[...w].findIndex((c,j)=>DU.includes(c)&&/[ء-غف-ي]/.test(w[j+1]||""));return j<0?-1:j+1};
+document.querySelectorAll(".sp").forEach(h=>{h.innerHTML='<span class="tx">'+h.textContent.split(" ").map(w=>'<span class="w" data-k="'+K(w)+'"><i>'+w+'</i></span>').join(" ")+'</span>'});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll(".gl").forEach(g=>g.classList.add("in"));e.target.querySelectorAll("[data-n]").forEach(c=>{const t=+c.dataset.n;let n=0;const iv=setInterval(()=>{c.textContent=++n;if(n>=t)clearInterval(iv)},60)});io.unobserve(e.target)}}),{threshold:.18});
 document.querySelectorAll(".rv").forEach(s=>io.observe(s));
 const op=()=>{$("#ld").classList.add("o");document.body.classList.add("go")};
@@ -238,6 +267,18 @@ requestAnimationFrame(f)})(0);
 document.querySelectorAll(".bt,.ph").forEach(b=>{b.addEventListener("mousemove",e=>{const r=b.getBoundingClientRect();b.style.translate=`${(e.clientX-r.left-r.width/2)*.22}px ${(e.clientY-r.top-r.height/2)*.3}px`});b.addEventListener("mouseleave",()=>b.style.translate="")});
 document.querySelectorAll("a,li,.bt").forEach(a=>{a.addEventListener("mouseenter",()=>cu.classList.add("h"));a.addEventListener("mouseleave",()=>cu.classList.remove("h"))});
 addEventListener("scroll",()=>{nv.classList.toggle("s",scrollY>60);nv.style.setProperty("--p",scrollY/(document.body.scrollHeight-innerHeight||1))},{passive:true});
+
+/* kashida + weight */
+const wl=[...document.querySelectorAll("h2.ln .w")];
+wl.forEach(w=>{const i=w.firstChild,b=i.textContent,k=+w.dataset.k;let n=0,tm;const st=()=>{i.textContent=k<0?b:b.slice(0,k)+"ـ".repeat(n)+b.slice(k)},go=d=>{clearInterval(tm);tm=setInterval(()=>{n+=d;if(n<=0||n>=4){n=Math.max(0,Math.min(4,n));clearInterval(tm)}st()},50)};if(!RM&&k>=0){w.onmouseenter=()=>go(1);w.onmouseleave=()=>go(-1)}});
+addEventListener("mousemove",e=>{if(RM)return;wl.forEach(w=>{if(!w.closest(".sec").classList.contains("in"))return;const r=w.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const d=Math.hypot(e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2);w.firstChild.style.fontWeight=Math.round(560+140*Math.max(0,1-d/260))})});
+/* why-scale */
+const W=[["الخبــرة","فريق من المحامين والمستشارين تفوق خبراتهم 10 سنوات، ويحملون درجات عليا في القانون."],["الاحتــراف","نجمع بين العمق الأكاديمي والفهم العملي لنقدم استشارات دقيقة، وحلولًا قانونية مصممة خصيصًا لتواكب تطلعات عملائنا."],["الابتــكار","لا نقدم حلولًا فحسب، بل نبني شراكاتنا على الثقة والشفافية والجودة."]];
+const bs=$("#bs"),wd=$(".wd");
+function sb(i,fast){bs.dataset.s=i;bs.querySelectorAll("button").forEach(b=>b.classList.toggle("a",+b.dataset.i==i));const f=()=>{$("#wh").textContent=W[i][0];$("#wp").textContent=W[i][1];wd.classList.remove("sw")};if(fast)return f();wd.classList.add("sw");setTimeout(f,220)}
+bs.querySelectorAll("button").forEach(b=>{const i=+b.dataset.i;b.onmouseenter=b.onclick=b.onfocus=()=>sb(i)});sb(1,1);
+/* curved section edges */
+[["ab","var(--n)"],["vs","var(--g)"],["wy","var(--n2)"],["ct","var(--g)"]].forEach(([id,c])=>$("#"+id).insertAdjacentHTML("afterbegin",`<svg class="dv" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true" style="--dvc:${c}"><path d="M0 0H200V20C130 20 70 7 0 0Z"/></svg>`));
 </script>
 </body>
 </html>
